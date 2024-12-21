@@ -50,7 +50,11 @@ La incidencia que se muestra en la imagen hace referencia a un bloque de líneas
 
 SonarCloud detecta este tipo de problemas porque el código comentado afecta la mantenibilidad del proyecto. Aunque comentar código puede ser útil durante el desarrollo, mantener bloques de código comentado en el repositorio puede generar confusión entre los desarrolladores, dificultar la lectura y provocar que partes obsoletas del código queden almacenadas innecesariamente.
 
-Para ello vamos al lugar que nos indican en el código y vamos a borrar (explicamos lo que hemos hecho)
+Para ello vamos al lugar que nos indican en el código y vamos a borrar la siguiente línea de código (La 406) :
+
+![image](https://github.com/user-attachments/assets/436ad33b-7b45-4395-aefe-58bb779d239b)
+
+Una vez borrado ya estaría solucionado.
 
 **2ª Incidencia **
 
@@ -60,7 +64,17 @@ La incidencia reportada se refiere al uso inadecuado de operadores para comparar
 
 En Java (y en muchos lenguajes similares), el operador == compara referencias de memoria cuando se usa con objetos, incluidos Strings y tipos envolventes como Integer, Boolean, etc. Esto puede llevar a resultados inesperados, especialmente si las referencias apuntan a diferentes objetos que contienen valores equivalentes.
 
-El método equals(), en cambio, compara el contenido de los objetos, lo que garantiza una comparación lógica y precisa. (Explicamos lo que hemos hecho)
+El método equals(), en cambio, compara el contenido de los objetos, lo que garantiza una comparación lógica y precisa.
+
+Por ello vamos a cambiar la siguiente línea de código: 
+
+![image](https://github.com/user-attachments/assets/e20f5934-36fe-4a4f-8c51-95fdb11940ed)
+
+Por esto : 
+
+![image](https://github.com/user-attachments/assets/1897157a-e113-4cd9-a849-2521e1d3b8e5)
+
+Y ya estaría.
 
 **3ª Incidencia **
 
@@ -68,7 +82,16 @@ El método equals(), en cambio, compara el contenido de los objetos, lo que gara
 
 La incidencia hace referencia a una mala gestión de la clase Random en Java. Específicamente, SonarCloud indica que la instancia de Random debería ser creada y reutilizada en lugar de generarla repetidamente.
 
-La clase Random se utiliza para generar números aleatorios. Si se crean múltiples instancias de Random dentro de un período de tiempo muy corto (especialmente en bucles), pueden producirse problemas, como la generación de valores redundantes o poco aleatorios debido a que comparten la misma semilla inicial basada en el tiempo del sistema. Esto afecta la confiabilidad del programa. (Explicamos lo que hemos hecho)
+La clase Random se utiliza para generar números aleatorios. Si se crean múltiples instancias de Random dentro de un período de tiempo muy corto (especialmente en bucles), pueden producirse problemas, como la generación de valores redundantes o poco aleatorios debido a que comparten la misma semilla inicial basada en el tiempo del sistema. Esto afecta la confiabilidad del programa.
+Por tanto debemos cambiar aquí lo siguiente : 
+
+![image](https://github.com/user-attachments/assets/c170f26b-e99c-4227-aa30-31e657f3d18b)
+
+Por esto : 
+
+![image](https://github.com/user-attachments/assets/2e0a6742-28fa-44d5-bbf1-1f0221950086)
+
+Al hacer esto creamos una única instancia de Random para generar números aleatorios, que luego reutilizamos en el bucle. Esto mejora la eficiencia al evitar la creación de múltiples instancias y garantiza números más variados, evitando problemas de repetición o poca aleatoriedad.
 
 **4ª Incidencia **
 
@@ -76,8 +99,16 @@ La clase Random se utiliza para generar números aleatorios. Si se crean múltip
 
 Esta incidencia sugiere un cambio menor para hacer que el código sea más legible y consistente con las normas de nomenclatura definidas. Se debería renombrar el campo video_user a algo como videoUser para cumplir con el formato esperado por la expresión regular ^[a-z][a-zA-Z0-9]*$. Esto facilita la mantenibilidad del código a largo plazo.
 
+Para ello en este caso solo nos bastaría con quitar el guión bajo del nombre y estaría la incidencia solucionada.
+
+![image](https://github.com/user-attachments/assets/a30f9f04-df4d-4bfa-bfa3-5f6768f0d270)
+
 **5ª Incidencia **
 
 ![image](https://github.com/user-attachments/assets/dc0cd25c-d4db-438d-92e1-c4f9c3abb794)
 
 Este problema sugiere limpiar el código eliminando una declaración vacía que no tiene ningún propósito funcional. Esto ayuda a mantener el código más claro y a evitar confusiones futuras. La corrección implica revisar y eliminar el statement vacío en la línea 13, verificando si fue un descuido o si requiere reemplazo por un bloque válido.
+
+![image](https://github.com/user-attachments/assets/20e7a958-d795-48c6-a402-c9a02c9c3168)
+
+En este caso nos pedía que borraramos un simple punto y coma que se nos habría pasado a la hora del desarrollo
