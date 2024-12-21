@@ -10,35 +10,35 @@ Este informe incluye métricas clave sobre la calidad del código, destacando pr
 
 Resumen de resultados de SonarCloud:
 
-Seguridad (Security):
+**Seguridad (Security):**
 
-6 problemas abiertos con una calificación de C.
+* 6 problemas abiertos con una calificación de C.
 
-Estos problemas pueden implicar vulnerabilidades que podrían ser explotadas en el sistema. Es esencial abordar al menos algunos de estos problemas, priorizando los de mayor severidad.
+* Estos problemas pueden implicar vulnerabilidades que podrían ser explotadas en el sistema. Es esencial abordar al menos algunos de estos problemas, priorizando los de mayor severidad.
 
-Confiabilidad (Reliability):
+**Confiabilidad (Reliability):**
 
-13 problemas abiertos con una calificación de D.
+* 13 problemas abiertos con una calificación de D.
 
-Esto indica que hay defectos en el código que podrían causar fallos durante su ejecución. Resolver al menos parte de estas incidencias mejorará la estabilidad del software.
+* Esto indica que hay defectos en el código que podrían causar fallos durante su ejecución. Resolver al menos parte de estas incidencias mejorará la estabilidad del software.
 
-Mantenibilidad (Maintainability):
+**Mantenibilidad (Maintainability):**
 
-161 problemas abiertos, pero con una calificación de A.
+* 161 problemas abiertos, pero con una calificación de A.
 
-Aunque hay muchas incidencias relacionadas con mantenibilidad, estas son de menor prioridad en comparación con seguridad y confiabilidad. Resolver problemas aquí mejora la claridad y el mantenimiento a largo plazo del código.
+* Aunque hay muchas incidencias relacionadas con mantenibilidad, estas son de menor prioridad en comparación con seguridad y confiabilidad. Resolver problemas aquí mejora la claridad y el mantenimiento a largo plazo del código.
 
-Duplicación (Duplications):
+**Duplicación (Duplications):**
 
-Hay un 5.9% de duplicación en 5.3k líneas de código.
+* Hay un 5.9% de duplicación en 5.3k líneas de código.
 
-Reducir las duplicaciones es importante para evitar redundancias que compliquen el mantenimiento y aumenten el riesgo de errores.
+* Reducir las duplicaciones es importante para evitar redundancias que compliquen el mantenimiento y aumenten el riesgo de errores.
 
-Cobertura (Coverage):
+**Cobertura (Coverage):**
 
-No se encuentra configurada la cobertura de pruebas.
+* No se encuentra configurada la cobertura de pruebas.
 
-Esto significa que no se está midiendo cuánto del código está siendo cubierto por pruebas automatizadas. Configurar esto es crucial para garantizar la calidad.
+* Esto significa que no se está midiendo cuánto del código está siendo cubierto por pruebas automatizadas. Configurar esto es crucial para garantizar la calidad.
 
 Ahora vamos a proceder a corregir las incidencias que hemos seleccionado 
 
