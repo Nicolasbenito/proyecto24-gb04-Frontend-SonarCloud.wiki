@@ -42,7 +42,7 @@ Resumen de resultados de SonarCloud:
 
 Ahora vamos a proceder a corregir las incidencias que hemos seleccionado 
 
-**1ª Incidencia **
+**1ª Incidencia**
 
 ![Imagen de WhatsApp 2024-12-21 a las 13 16 33_51df48ec](https://github.com/user-attachments/assets/3e40e3e6-c567-412a-8f65-9441ab72b8ae)
 
@@ -56,7 +56,7 @@ Para ello vamos al lugar que nos indican en el código y vamos a borrar la sigui
 
 Una vez borrado ya estaría solucionado.
 
-**2ª Incidencia **
+**2ª Incidencia**
 
 ![image](https://github.com/user-attachments/assets/459121b4-2468-45b0-ab4c-405e2252a28e)
 
@@ -76,7 +76,7 @@ Por esto :
 
 Y ya estaría.
 
-**3ª Incidencia **
+**3ª Incidencia**
 
 ![image](https://github.com/user-attachments/assets/a797d244-9608-476d-b00e-ebf1999a0595)
 
@@ -93,7 +93,7 @@ Por esto :
 
 Al hacer esto creamos una única instancia de Random para generar números aleatorios, que luego reutilizamos en el bucle. Esto mejora la eficiencia al evitar la creación de múltiples instancias y garantiza números más variados, evitando problemas de repetición o poca aleatoriedad.
 
-**4ª Incidencia **
+**4ª Incidencia**
 
 ![image](https://github.com/user-attachments/assets/93d15de0-5aca-4347-a6fd-c1cb6ed1a148)
 
@@ -103,7 +103,7 @@ Para ello en este caso solo nos bastaría con quitar el guión bajo del nombre y
 
 ![image](https://github.com/user-attachments/assets/a30f9f04-df4d-4bfa-bfa3-5f6768f0d270)
 
-**5ª Incidencia **
+**5ª Incidencia**
 
 ![image](https://github.com/user-attachments/assets/dc0cd25c-d4db-438d-92e1-c4f9c3abb794)
 
