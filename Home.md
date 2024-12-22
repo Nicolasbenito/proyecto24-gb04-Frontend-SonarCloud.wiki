@@ -111,4 +111,31 @@ Este problema sugiere limpiar el código eliminando una declaración vacía que 
 
 ![image](https://github.com/user-attachments/assets/20e7a958-d795-48c6-a402-c9a02c9c3168)
 
-En este caso nos pedía que borraramos un simple punto y coma que se nos habría pasado a la hora del desarrollo
+En este caso nos pedía que borraramos un simple punto y coma que se nos habría pasado a la hora del desarrollo.
+
+Una vez realizados los cambios,Sonar se actualiza y nos muestra lo siguiente : 
+
+![image](https://github.com/user-attachments/assets/77ac45e1-9e88-4b00-be52-82cdf144abc6)
+
+Mejoras:
+1. Duplicación de Código:
+
+* Antes: 5.9% de duplicación en 5.3k líneas.
+* Ahora: 10.8% de duplicación en 2.6k líneas.
+* Aunque el porcentaje aumentó, se redujo el número total de líneas analizadas, lo que implica una mejor segmentación del código.
+
+2. Fiabilidad:
+
+* Antes: 13 problemas abiertos (calificación D).
+* Ahora: 8 problemas abiertos (calificación D).
+* Se ha resuelto un total de 5 problemas, mejorando ligeramente este aspecto.
+* Aspectos que se mantienen:
+
+3. Seguridad:
+
+* Se mantienen 6 problemas abiertos con una calificación C.
+
+4. Mantenibilidad:
+
+* Los problemas abiertos pasaron de 161 a 151, pero sigue manteniendo una calificación A.
+
